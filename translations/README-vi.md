@@ -60,10 +60,10 @@ Có rất nhiều điều để học trong một chương trình Khoa học Má
 
 ### Kế hoạch học tập
 
-- [Giới thiệu?](#giới-thiệu)
-- [Vì sao tôi cần tài liệu này?](#vì-sao-tôi-cần-tài-liệu-này)
-- [Sử dụng tài liệu này như thế nào?](#sử-dụng-tài-liệu-này-như-thế-nào)
-- [Đừng nghĩ rằng bạn không đủ thông minh](#đừng-nghĩ-rằng-bạn-không-đủ-thông-minh)
+- [Giới thiệu?](#giới-thiệu) [X]
+- [Vì sao tôi cần tài liệu này?](#vì-sao-tôi-cần-tài-liệu-này) [X]
+- [Sử dụng tài liệu này như thế nào?](#sử-dụng-tài-liệu-này-như-thế-nào) [X]
+- [Đừng nghĩ rằng bạn không đủ thông minh](#đừng-nghĩ-rằng-bạn-không-đủ-thông-minh) [X]
 - [Về nguồn video](#về-nguồn-video)
 - [Chọn ngôn ngữ lập trình cho cuộc phỏng vấn](#chọn-ngôn-ngữ-lập-trình-cho-cuộc-phỏng-vấn)
 - [Sách về Cấu Trúc Dữ Liệu và Thuật Toán](#sách-về-cấu-trúc-dữ-liệu-và-thuật-toán)
